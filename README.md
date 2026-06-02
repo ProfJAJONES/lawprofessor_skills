@@ -40,9 +40,9 @@ Useful if you prefer a guided UI:
 
 1. Run `/plugin` inside Claude Code to open the plugin manager
 2. Navigate to the **Marketplaces** tab
-3. Add the source URL: `https://github.com/mccainchanal-ai/Law-Prof-Toolkit`
+3. Add the source URL: `[https://github.com/mccainchanal-ai/Law-Prof-Toolkit](https://github.com/ProfJAJONES/lawprofessor_skills'`
 4. Switch to the **Discover** tab
-5. Find **Law Professor Toolkit** and press Enter to select it
+5. Find **LawProfessor_skills** and press Enter to select it
 6. Choose your install scope — **User** (available in all projects) or **Project** (this project only)
 7. Run `/reload-plugins` to activate
 
@@ -54,7 +54,7 @@ If you can't reach GitHub from Claude Code directly:
 
 1. Clone or download the repository:
    ```bash
-   git clone https://github.com/mccainchanal-ai/Law-Prof-Toolkit.git
+   git clone https://github.com/ProfJAJONES/lawprofessor_skills/
    ```
 2. Copy the folder into your Claude plugins directory:
    - **macOS/Linux:** `~/.claude/plugins/`
